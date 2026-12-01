@@ -1,4 +1,4 @@
-from random import randint, random
+from random import randint
+
 for i in range(200):
-    for j in range(2):
-        print(randint(1,8))
+    print(randint(1, 8), randint(1, 8))
